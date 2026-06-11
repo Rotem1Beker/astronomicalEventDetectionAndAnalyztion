@@ -1,0 +1,32 @@
+# Virtual environment
+venv/
+.env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter (אם תשתמש)
+.ipynb_checkpoints/
+
+# PyTorch / models
+*.pt
+*.pth
+
+# Data files
+data/*.npy
+data/*.csv
+data/*.h5
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

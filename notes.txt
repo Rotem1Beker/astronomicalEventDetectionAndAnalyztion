@@ -1,0 +1,12 @@
+היי רותם
+תראי סרטונים על איך מאמנים רשת נוירונים (כדי ליצור קבצי 
+train)
+פלוס חפשי סרטונים על
+Rapid likelihood free inference 
+accelerated hardware
+Posterior estimation
+(השורה מעל היא פרק 5 בקובץ במאמרים)
+להכיר סוגים שונים של loss
+
+Confusion matrix precision recall
+batches
